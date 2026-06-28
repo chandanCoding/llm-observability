@@ -1,0 +1,2 @@
+# Zero runtime dependencies. Optional:
+#   pip install pytest   # to run tests
